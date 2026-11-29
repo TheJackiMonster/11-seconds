@@ -49,7 +49,7 @@ parts:
   chuckle-express:
     plugin: dump
     source: https://github.com/thejackimonster/11-seconds.git
-    source-tag: v1.0.0
+    source-tag: v1.0.0-fix-appstream
     build-packages:
       - git-lfs
     stage-packages:
