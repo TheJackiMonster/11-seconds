@@ -1,0 +1,77 @@
+name: 11-seconds
+version: 1.0.0
+title: 11 Seconds Demo
+summary: Solve puzzle chambers in time
+description: |
+  A few seconds left
+
+  But what are you? A snail? A blob with a weird face? Anyway, in 11 seconds you need to solve the next puzzle room by moving around obstacles or pushing those boxes away to find a path towards the next level. Sometimes this short amount of time can be quite limiting which gives you a reason to manipulate time towards your favor.
+
+  Gameplay:
+
+  You can move around on two axes through the puzzle rooms while pushing automatically if you bump against a movable object. If you move over a collectable object, you take it. Nothing is left behind. Just keep your eyes open to figure out how to get to the next level.
+website:
+  - https://thejackimonster.itch.io/11-seconds
+contact:
+  - contact@thejackimonster.de
+adopt-info: 11-seconds
+icon: share/icons/hicolor/256x256/apps/de.thejackimonster.ElevenSeconds.png
+base: core24
+confinement: strict
+grade: stable
+
+platforms:
+  amd64:
+    build-on: [amd64]
+    build-for: [amd64]
+  arm64:
+    build-on: [arm64]
+    build-for: [arm64]
+
+slots:
+  chuckle-express:
+    interface: dbus
+    bus: session
+    name: de.thejackimonster.ElevenSeconds
+
+apps:
+  chuckle-express:
+    command: usr/bin/11-seconds
+    extensions: [gnome]
+    plugs:
+      - home
+      - audio-playback
+      - opengl
+    desktop: 11-seconds.desktop
+    common-id: de.thejackimonster.ElevenSeconds
+
+parts:
+  chuckle-express:
+    plugin: dump
+    source: https://github.com/thejackimonster/11-seconds.git
+    source-tag: v1.0.0
+    build-packages:
+      - git-lfs
+    stage-packages:
+      - git-lfs
+    override-build: |
+      snapcraftctl build
+      git lfs pull
+    override-prime: |
+      cd $CRAFT_PART_INSTALL
+      mkdir -p $CRAFT_PRIME/usr/bin
+      case "$SNAP_ARCH" in
+        amd64)
+          cp bin/11-seconds-demo.x86_64 $CRAFT_PRIME/usr/bin/11-seconds
+          ;;
+        arm64)
+          cp bin/11-seconds-demo.aarch64 $CRAFT_PRIME/usr/bin/11-seconds
+          ;;
+        *)
+          echo "Unsupported architecture: $SNAP_ARCH" >&2
+          exit 1
+          ;;
+      esac
+      mkdir -p $CRAFT_PRIME/usr/share
+      cp -r share $CRAFT_PRIME/usr/
+

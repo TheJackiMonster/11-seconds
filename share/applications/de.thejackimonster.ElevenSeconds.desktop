@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=11 Seconds
+Comment=Solve puzzle chambers in time
+TryExec=11-seconds
+Exec=11-seconds
+Icon=de.thejackimonster.ElevenSeconds
+Terminal=false
+StartupWMClass=ElevenSeconds
+Type=Application
+Categories=Game;
+Keywords=11-seconds;eleven;seconds;time;de.thejackimonster.ElevenSeconds;
+X-Purism-FormFactor=Workstation;

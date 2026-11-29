@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Tobias Frisch -->
+<component type="desktop">
+	<id>de.thejackimonster.ElevenSeconds</id>
+	<metadata_license>CC0-1.0</metadata_license>
+	<project_license>LicenseRef-proprietary</project_license>
+	<content_rating type="oars-1.1">
+	</content_rating>
+
+	<developer id="de.thejackimonster">
+		<name>Tobias Frisch</name>
+	</developer>
+
+	<name>11 Seconds Demo</name>
+	<summary>Solve puzzle chambers in time</summary>
+	<description>
+		<p>
+			A few seconds left
+		</p>
+		<p>
+			But what are you? A snail? A blob with a weird face? Anyway, in 11 seconds you need to solve the next puzzle room by moving around obstacles or pushing those boxes away to find a path towards the next level. Sometimes this short amount of time can be quite limiting which gives you a reason to manipulate time towards your favor.
+		</p>
+
+		<p>
+			Gameplay:
+		</p>
+		<p>
+			You can move around on two axes through the puzzle rooms while pushing automatically if you bump against a movable object. If you move over a collectable object, you take it. Nothing is left behind. Just keep your eyes open to figure out how to get to the next level.
+		</p>
+	</description>
+
+	<supports>
+		<control>keyboard</control>
+		<control>gamepad</control>
+	</supports>
+
+	<recommends>
+		<display_length compare="ge">1280</display_length>
+	</recommends>
+
+	<requires>
+		<display_length compare="ge">1280</display_length>
+		<display_length compare="le">3840</display_length>
+	</requires>
+
+	<screenshots>
+		<screenshot type="default">
+			<caption>Screenshot of the 3rd level</caption>
+			<image>https://raw.githubusercontent.com/TheJackiMonster/11-seconds/main/screenshots/screenshot-0.png</image>
+		</screenshot>
+		<screenshot>
+			<caption>Screenshot of the 4th level</caption>
+			<image>https://raw.githubusercontent.com/TheJackiMonster/11-seconds/main/screenshots/screenshot-1.png</image>
+		</screenshot>
+		<screenshot>
+			<caption>Screenshot of the 5th level</caption>
+			<image>https://raw.githubusercontent.com/TheJackiMonster/11-seconds/main/screenshots/screenshot-2.png</image>
+		</screenshot>
+		<screenshot>
+			<caption>Screenshot of the 6th level</caption>
+			<image>https://raw.githubusercontent.com/TheJackiMonster/11-seconds/main/screenshots/screenshot-3.png</image>
+		</screenshot>
+		<screenshot>
+			<caption>Screenshot of the 13th level</caption>
+			<image>https://raw.githubusercontent.com/TheJackiMonster/11-seconds/main/screenshots/screenshot-4.png</image>
+		</screenshot>
+	</screenshots>
+
+	<url type="homepage">https://thejackimonster.itch.io/11-seconds</url>
+	<url type="contact">https://thejackimonster.de/contact</url>
+	<url type="bugtracker">https://github.com/TheJackiMonster/11-seconds/issues</url>
+	<url type="donation">https://ko-fi.com/thejackimonster</url>
+
+	<update_contact>jacki_at_thejackimonster.de</update_contact>
+
+	<launchable type="desktop-id">de.thejackimonster.ElevenSeconds.desktop</launchable>
+
+	<releases>
+		<release version="1.0.0" date="2026-12-01">
+			<description>
+				<p>I figured that while I'm still working on this new game, I could already release a demo build for people trying it out. There are up to 20 levels available in the demo and I will develop a lot more. Also some other features will be added to the full game.</p>
+
+				<p>Still if you have any feedback on "11 Seconds" so far, feel free to play the demo here and leave a note for me. Enjoy the game!</p>
+			</description>
+		</release>
+	</releases>
+
+	<branding>
+		<color type="primary" scheme_preference="light">#3E494D</color>
+		<color type="primary" scheme_preference="dark">#1F2627</color>
+	</branding>
+</component>
