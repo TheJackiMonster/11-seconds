@@ -3,7 +3,7 @@
 <component type="desktop">
 	<id>de.thejackimonster.ElevenSeconds</id>
 	<metadata_license>CC0-1.0</metadata_license>
-	<project_license>LicenseRef-proprietary</project_license>
+	<project_license>LicenseRef-proprietary=https://github.com/TheJackiMonster/11-seconds/blob/main/share/licenses/de.thejackimonster.ElevenSeconds/LICENSE</project_license>
 	<content_rating type="oars-1.1">
 	</content_rating>
 
@@ -35,7 +35,7 @@
 	</supports>
 
 	<recommends>
-		<display_length compare="ge">1280</display_length>
+		<display_length compare="ge">1920</display_length>
 	</recommends>
 
 	<requires>
