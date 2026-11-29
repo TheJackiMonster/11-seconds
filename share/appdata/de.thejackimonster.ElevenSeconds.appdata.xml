@@ -76,7 +76,7 @@
 	<launchable type="desktop-id">de.thejackimonster.ElevenSeconds.desktop</launchable>
 
 	<releases>
-		<release version="1.0.0" date="2026-12-01">
+		<release version="1.0.0" date="2026-11-28">
 			<description>
 				<p>I figured that while I'm still working on this new game, I could already release a demo build for people trying it out. There are up to 20 levels available in the demo and I will develop a lot more. Also some other features will be added to the full game.</p>
 
